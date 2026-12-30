@@ -1,0 +1,514 @@
+[
+  {
+    "invoice_id": "INV-0001",
+    "order_id": "SS-0001",
+    "carrier": "NorthStar",
+    "amount": 116.02,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0002",
+    "order_id": "SS-0002",
+    "carrier": "NorthStar",
+    "amount": 163.23,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0003",
+    "order_id": "SS-0003",
+    "carrier": "BlueDart",
+    "amount": 63.17,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0004",
+    "order_id": "SS-0004",
+    "carrier": "NorthStar",
+    "amount": 115.67,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0005",
+    "order_id": "SS-0005",
+    "carrier": "BlueDart",
+    "amount": 179.76,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0006",
+    "order_id": "SS-0006",
+    "carrier": "BlueDart",
+    "amount": 260.99,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0007",
+    "order_id": "SS-0007",
+    "carrier": "BlueDart",
+    "amount": 142.03,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0008",
+    "order_id": "SS-0008",
+    "carrier": "BlueDart",
+    "amount": 158.76,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0009",
+    "order_id": "SS-0009",
+    "carrier": "NorthStar",
+    "amount": 102.26,
+    "currency": "EUR",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0010",
+    "order_id": "SS-0010",
+    "carrier": "NorthStar",
+    "amount": 49.94,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0011",
+    "order_id": "SS-0011",
+    "carrier": "NorthStar",
+    "amount": 5412.5,
+    "currency": "INR",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0012",
+    "order_id": "SS-0012",
+    "carrier": "NorthStar",
+    "amount": 66.33,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0013",
+    "order_id": "SS-0013",
+    "carrier": "RapidFreight",
+    "amount": 36.64,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0014",
+    "order_id": "SS-0014",
+    "carrier": "BlueDart",
+    "amount": 128.78,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0015",
+    "order_id": "SS-0015",
+    "carrier": "BlueDart",
+    "amount": 135.11,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0016",
+    "order_id": "SS-0016",
+    "carrier": "NorthStar",
+    "amount": 36.01,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0017",
+    "order_id": "SS-0017",
+    "carrier": "BlueDart",
+    "amount": 171.94,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0018",
+    "order_id": "SS-0018",
+    "carrier": "BlueDart",
+    "amount": 114.78,
+    "currency": "EUR",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0019",
+    "order_id": "SS-0019",
+    "carrier": "BlueDart",
+    "amount": 151.56,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0020",
+    "order_id": "SS-0020",
+    "carrier": "RapidFreight",
+    "amount": 150.81,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0021",
+    "order_id": "SS-0021",
+    "carrier": "RapidFreight",
+    "amount": 180.63,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0022",
+    "order_id": "SS-0022",
+    "carrier": "NorthStar",
+    "amount": 12201.67,
+    "currency": "INR",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0023",
+    "order_id": "SS-0023",
+    "carrier": "RapidFreight",
+    "amount": 68.25,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0024",
+    "order_id": "SS-0024",
+    "carrier": "NorthStar",
+    "amount": 144.43,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0025",
+    "order_id": "SS-0025",
+    "carrier": "NorthStar",
+    "amount": 133.78,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0026",
+    "order_id": "SS-0026",
+    "carrier": "BlueDart",
+    "amount": 36.37,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0027",
+    "order_id": "SS-0027",
+    "carrier": "NorthStar",
+    "amount": 181.26,
+    "currency": "EUR",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0028",
+    "order_id": "SS-0028",
+    "carrier": "RapidFreight",
+    "amount": 46.86,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0029",
+    "order_id": "SS-0029",
+    "carrier": "RapidFreight",
+    "amount": 49.88,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0030",
+    "order_id": "SS-0030",
+    "carrier": "NorthStar",
+    "amount": 178.62,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0031",
+    "order_id": "SS-0031",
+    "carrier": "BlueDart",
+    "amount": 68.13,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0032",
+    "order_id": "SS-0032",
+    "carrier": "RapidFreight",
+    "amount": 142.11,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0033",
+    "order_id": "SS-0033",
+    "carrier": "BlueDart",
+    "amount": 12895.0,
+    "currency": "INR",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0034",
+    "order_id": "SS-0034",
+    "carrier": "BlueDart",
+    "amount": 169.72,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0035",
+    "order_id": "SS-0035",
+    "carrier": "NorthStar",
+    "amount": 137.45,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0036",
+    "order_id": "SS-0036",
+    "carrier": "RapidFreight",
+    "amount": 137.59,
+    "currency": "EUR",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0037",
+    "order_id": "SS-0037",
+    "carrier": "NorthStar",
+    "amount": 157.4,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0038",
+    "order_id": "SS-0038",
+    "carrier": "RapidFreight",
+    "amount": 80.34,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0039",
+    "order_id": "SS-0039",
+    "carrier": "RapidFreight",
+    "amount": 223.42,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0040",
+    "order_id": "SS-0040",
+    "carrier": "BlueDart",
+    "amount": 66.2,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0041",
+    "order_id": "SS-0041",
+    "carrier": "BlueDart",
+    "amount": 153.14,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0042",
+    "order_id": "SS-0042",
+    "carrier": "NorthStar",
+    "amount": 45.71,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0043",
+    "order_id": "SS-0043",
+    "carrier": "NorthStar",
+    "amount": 81.42,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0044",
+    "order_id": "SS-0044",
+    "carrier": "NorthStar",
+    "amount": 3594.17,
+    "currency": "INR",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0045",
+    "order_id": "SS-0045",
+    "carrier": "NorthStar",
+    "amount": 131.23,
+    "currency": "EUR",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0046",
+    "order_id": "SS-0046",
+    "carrier": "BlueDart",
+    "amount": 97.35,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0047",
+    "order_id": "SS-0047",
+    "carrier": "NorthStar",
+    "amount": 55.66,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0048",
+    "order_id": "SS-0048",
+    "carrier": "NorthStar",
+    "amount": 124.76,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0049",
+    "order_id": "SS-0049",
+    "carrier": "RapidFreight",
+    "amount": 106.63,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0050",
+    "order_id": "SS-0050",
+    "carrier": "BlueDart",
+    "amount": 158.66,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0051",
+    "order_id": "SS-0051",
+    "carrier": "RapidFreight",
+    "amount": 161.7,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0052",
+    "order_id": "SS-0052",
+    "carrier": "RapidFreight",
+    "amount": 150.59,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0053",
+    "order_id": "SS-0053",
+    "carrier": "BlueDart",
+    "amount": 55.8,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0054",
+    "order_id": "SS-0054",
+    "carrier": "BlueDart",
+    "amount": 118.2,
+    "currency": "EUR",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0055",
+    "order_id": "SS-0055",
+    "carrier": "BlueDart",
+    "amount": 7781.67,
+    "currency": "INR",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0056",
+    "order_id": "SS-0056",
+    "carrier": "BlueDart",
+    "amount": 156.8,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0057",
+    "order_id": "SS-0057",
+    "carrier": "RapidFreight",
+    "amount": 143.61,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0058",
+    "order_id": "SS-0058",
+    "carrier": "RapidFreight",
+    "amount": 49.59,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0059",
+    "order_id": "SS-0059",
+    "carrier": "NorthStar",
+    "amount": 133.88,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-0060",
+    "order_id": "SS-0060",
+    "carrier": "RapidFreight",
+    "amount": 131.0,
+    "currency": "USD",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-DUP-001",
+    "order_id": "SS-0006",
+    "carrier": "NorthStar",
+    "amount": 95.0,
+    "currency": "USD",
+    "invoice_date": "2026-12-16"
+  },
+  {
+    "invoice_id": "INV-CANCEL-001",
+    "order_id": "SS-0014",
+    "carrier": "BlueDart",
+    "amount": 120.0,
+    "currency": "USD",
+    "invoice_date": "2026-12-16"
+  },
+  {
+    "invoice_id": "INV-ORPHAN-001",
+    "order_id": "SS-9998",
+    "carrier": "RapidFreight",
+    "amount": 88.0,
+    "currency": "USD",
+    "invoice_date": "2026-12-16"
+  },
+  {
+    "invoice_id": "INV-BAD-001",
+    "order_id": "SS-0002",
+    "carrier": "NorthStar",
+    "amount": "not-a-number",
+    "currency": "USD",
+    "invoice_date": "2026-12-16"
+  }
+]
